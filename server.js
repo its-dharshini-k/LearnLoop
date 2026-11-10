@@ -12,6 +12,8 @@ dotenv.config();
 
 const app = express();
 
+app.set("trust proxy", 1);
+
 // =====================================
 // REQUEST TRACKER
 // =====================================
@@ -45,10 +47,10 @@ app.use(
 
         cookie: {
             httpOnly: true,
-            secure: false,
+            secure: process.env.NODE_ENV === "production",
             sameSite: "lax",
             maxAge: 24 * 60 * 60 * 1000
-        }
+}
     })
 );
 
