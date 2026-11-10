@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LearnLoop - Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- LEFT SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2 class="sidebar-logo">LearnLoop</h2>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="nav-link active">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a href="planner.html" class="nav-link">
+                    <span>▤</span>
+                    Study Planner
+                </a>
+
+                <a href="resources.html" class="nav-link">
+                    <span>▧</span>
+                    Resources
+                </a>
+
+            </nav>
+
+            <a href="index.html" class="logout-link" id="logoutBtn">
+                Logout
+            </a>
+
+        </aside>
+
+
+        <!-- MAIN DASHBOARD -->
+
+        <main class="main-content">
+
+            <!-- TOP HEADER -->
+
+            <header class="topbar">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Your personal learning space</p>
+                </div>
+
+                <button
+                    class="profile-btn"
+                    id="profileBtn"
+                    aria-label="Profile"
+                    title="Profile">
+
+                    👤
+
+                </button>
+
+            </header>
+
+
+            <!-- WELCOME SECTION -->
+
+            <section class="welcome-section">
+
+                <h2>Welcome back!</h2>
+
+                <p>
+                    Small steps, great results.
+                    Keep moving towards your learning goals.
+                </p>
+
+            </section>
+
+
+            <!-- TASK STATISTICS -->
+
+            <section class="stats-container">
+
+                <div class="stat-card">
+
+                    <p>Total Tasks</p>
+
+                    <h2 id="totalTasks">0</h2>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <p>Pending Tasks</p>
+
+                    <h2 id="pendingTasks">0</h2>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <p>Completed Tasks</p>
+
+                    <h2 id="completedTasks">0</h2>
+
+                </div>
+
+            </section>
+
+
+            <!-- BOTTOM DASHBOARD SECTION -->
+
+            <section class="dashboard-bottom">
+
+
+                <!-- RECENT ACTIVITIES - LEFT -->
+
+                <div class="activity-section">
+
+                    <div class="section-heading">
+
+                        <h2>Recent Activities</h2>
+
+                        <a href="planner.html">View all</a>
+
+                    </div>
+
+                    <div id="recentActivities" class="activity-list">
+
+                        <p class="empty-message">
+                            Your recent study activities
+                            will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MY PROGRESS - RIGHT -->
+
+                <div class="progress-section">
+
+                    <h2>My Progress</h2>
+
+                    <div class="progress-info">
+
+                        <h3 id="progressPercentage">0%</h3>
+
+                        <p>Tasks completed</p>
+
+                    </div>
+
+
+                    <div class="progress-bar">
+
+                        <div
+                            id="progressFill"
+                            class="progress-fill">
+                        </div>
+
+                    </div>
+
+
+                    <p
+                        class="progress-count"
+                        id="progressCount">
+
+                        0 of 0 tasks completed
+
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT FILES -->
+
+    <script src="js/common.js"></script>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

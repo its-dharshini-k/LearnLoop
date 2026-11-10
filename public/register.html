@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LearnLoop - Register</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <div class="login-card">
+
+            <h1 class="logo">LearnLoop</h1>
+
+            <p class="tagline">Create Your Account</p>
+
+            <form id="registerForm">
+
+                <div class="input-group">
+                    <input
+                        type="text"
+                        id="registerName"
+                        placeholder="Full Name"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <input
+                        type="email"
+                        id="registerEmail"
+                        placeholder="Email Address"
+                        required
+                    >
+                </div>
+
+                <div class="input-group password-input-group">
+                    <input
+                        type="password"
+                        id="registerPassword"
+                        placeholder="Password"
+                        required
+                        minlength="8"
+                    >
+
+                    <button
+                        type="button"
+                        class="password-toggle-btn"
+                        data-target="registerPassword"
+                    >
+                        Show
+                    </button>
+                </div>
+
+                <div class="input-group password-input-group">
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm Password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="password-toggle-btn"
+                        data-target="confirmPassword"
+                    >
+                        Show
+                    </button>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="register-link">
+                Already have an account?
+                <a href="index.html">Login</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+
+    <script>
+        document.querySelectorAll(".password-toggle-btn").forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                const passwordInput = document.getElementById(
+                    button.dataset.target
+                );
+
+                if (passwordInput.type === "password") {
+                    passwordInput.type = "text";
+                    button.textContent = "Hide";
+                } else {
+                    passwordInput.type = "password";
+                    button.textContent = "Show";
+                }
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,1334 @@
+
+/* =================================
+   LEARNLOOP - GLOBAL DESIGN
+================================= */
+
+:root {
+    --cream: #F7F6F2;
+    --sidebar: #F0EEE5;
+    --sage: #D9E3D9;
+    --beige: #B7A58A;
+    --green: #253B35;
+    --text: #333333;
+    --white: #FCFBF7;
+    --border: #E5E1D8;
+}
+
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--text);
+}
+
+/* =================================
+   LOGIN PAGE
+================================= */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px 30px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    box-shadow: 0 4px 15px rgba(45, 55, 45, 0.08);
+    text-align: center;
+}
+
+/* Logo */
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: var(--green);
+    margin-bottom: 8px;
+}
+
+.tagline {
+    font-size: 16px;
+    margin-bottom: 28px;
+    color: var(--text);
+}
+
+/* Input fields */
+
+.input-group {
+    margin-bottom: 12px;
+}
+
+.input-group input {
+    width: 100%;
+    height: 47px;
+    padding: 0 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background-color: var(--white);
+    font-size: 14px;
+    outline: none;
+    color: var(--text);
+}
+
+.input-group input:focus {
+    border-color: var(--beige);
+}
+
+/* Login button */
+
+.login-btn {
+    width: 100%;
+    height: 44px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--green);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #344E45;
+}
+
+/* Registration link */
+
+.register-link {
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.register-link a {
+    display: inline-block;
+    margin-left: 5px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: #F1E6D4;
+    color: #875A2B;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    background-color: #E8D8BD;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 480px) {
+
+    .login-card {
+        padding: 30px 20px;
+    }
+
+    .logo {
+        font-size: 36px;
+    }
+}
+
+
+/* =========================================
+   LEARNLOOP - DASHBOARD DESIGN
+========================================= */
+
+/* MAIN LAYOUT */
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--cream);
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 235px;
+    min-height: 100vh;
+    background-color: var(--sidebar);
+    padding: 30px 20px;
+
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar-logo {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: var(--green);
+    margin-bottom: 45px;
+    padding-left: 10px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 13px 14px;
+
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.nav-link span {
+    font-size: 18px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: var(--sage);
+    color: var(--green);
+}
+
+.logout-link {
+    margin-top: auto;
+    padding: 13px;
+
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 45px;
+}
+
+
+/* TOP HEADER */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 35px;
+}
+
+.topbar h1 {
+    color: var(--green);
+    font-size: 27px;
+    margin-bottom: 6px;
+}
+
+.topbar p {
+    font-size: 13px;
+    color: #777;
+}
+
+
+/* PROFILE ICON */
+
+.profile-btn {
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid var(--border);
+    border-radius: 50%;
+
+    background-color: var(--sage);
+    font-size: 19px;
+
+    cursor: pointer;
+}
+
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    background-color: var(--sage);
+
+    padding: 28px;
+    border-radius: 12px;
+
+    margin-bottom: 28px;
+}
+
+.welcome-section h2 {
+    color: var(--green);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* STATISTICS CARDS */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.stat-card {
+    background-color: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 11px;
+
+    padding: 23px;
+}
+
+.stat-card p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.stat-card h2 {
+    color: var(--green);
+    font-size: 30px;
+}
+
+
+/* BOTTOM SECTION */
+
+.dashboard-bottom {
+    display: grid;
+
+    grid-template-columns: 1.6fr 1fr;
+
+    gap: 22px;
+    align-items: stretch;
+}
+
+
+/* RECENT ACTIVITIES */
+
+.activity-section {
+    background-color: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 11px;
+
+    padding: 25px;
+    min-height: 200px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: var(--green);
+    font-size: 19px;
+}
+
+.section-heading a {
+    color: var(--green);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.empty-message {
+    color: #888;
+    font-size: 14px;
+    padding: 15px 0;
+}
+
+
+/* MY PROGRESS */
+
+.progress-section {
+    background-color: var(--sidebar);
+
+    border: 1px solid var(--border);
+    border-radius: 11px;
+
+    padding: 25px;
+    min-height: 200px;
+}
+
+.progress-section h2 {
+    color: var(--green);
+    font-size: 19px;
+
+    margin-bottom: 22px;
+}
+
+.progress-info h3 {
+    color: var(--green);
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.progress-info p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 17px;
+}
+
+
+/* PROGRESS BAR */
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+
+    background-color: var(--sage);
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+
+    background-color: var(--green);
+    border-radius: 20px;
+
+    transition: width 0.4s ease;
+}
+
+.progress-count {
+    margin-top: 12px;
+    color: #777;
+    font-size: 12px;
+}
+
+
+
+/* =================================
+   STUDY PLANNER - HEADER
+================================= */
+
+.planner-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.planner-topbar h1 {
+    font-size: 28px;
+    color: var(--green);
+    margin-bottom: 5px;
+}
+
+.planner-topbar p {
+    font-size: 14px;
+    color: #777777;
+}
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.add-task-top-btn {
+    background-color: var(--beige);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.add-task-top-btn:hover {
+    background-color: #A89579;
+}
+
+
+/* =================================
+   STUDY PLANNER - ADD TASK FORM
+================================= */
+
+.planner-form-section {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+#taskForm {
+    display: grid;
+    grid-template-columns: 1.3fr 1.3fr 1fr 0.8fr;
+    gap: 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 40px;
+    padding: 0 11px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: var(--white);
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--beige);
+}
+
+.planner-submit-btn {
+    grid-column: 1 / 3;
+    width: 100%;
+    height: 38px;
+    margin-top: 5px;
+    background-color: var(--green);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.planner-submit-btn:hover {
+    background-color: #344E45;
+}
+
+
+/* =================================
+   STUDY PLANNER - TASK FILTERS
+================================= */
+
+.task-list-section {
+    margin-top: 25px;
+}
+
+.task-list-section h2 {
+    color: var(--green);
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.task-filters {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.filter-btn {
+    padding: 8px 17px;
+    border: none;
+    border-radius: 20px;
+    background-color: #EEECE3;
+    color: var(--text);
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.filter-btn:hover {
+    background-color: var(--sage);
+}
+
+.filter-btn.active {
+    background-color: var(--green);
+    color: white;
+}
+
+/* Empty Task Message */
+
+.empty-message {
+    color: #888888;
+    font-size: 14px;
+    padding: 12px 0;
+}
+
+
+/* =================================
+   STUDY PLANNER - TASK CARDS
+================================= */
+
+.task-card {
+    display: grid;
+    grid-template-columns: 30px 2fr 0.7fr 1fr 0.8fr 80px;
+    align-items: center;
+    gap: 12px;
+
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    padding: 14px 16px;
+    margin-bottom: 10px;
+}
+
+.task-check {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--green);
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    color: var(--green);
+}
+
+.task-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.task-subject {
+    background-color: #EEECE3;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.task-date {
+    font-size: 13px;
+    color: var(--text);
+}
+
+.task-status {
+    padding: 6px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.task-status.pending {
+    background-color: #FCE7C7;
+    color: #98621F;
+}
+
+.task-status.completed {
+    background-color: #D9E3D9;
+    color: #344E45;
+}
+
+.task-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.task-actions button {
+    background: none;
+    border: none;
+    font-size: 17px;
+    cursor: pointer;
+    color: var(--green);
+}
+
+.task-actions button:hover {
+    color: var(--beige);
+}
+
+.planner-form-section {
+    display: none;
+}
+
+.planner-form-section.show-form {
+    display: block;
+}
+
+
+/* Planner Topbar */
+
+.planner-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.planner-heading h1 {
+    margin-bottom: 6px;
+}
+
+.planner-heading p {
+    color: #77766E;
+    margin-bottom: 18px;
+}
+
+/* Add Task Button */
+
+.add-task-top-btn {
+    display: block;
+}
+
+/* Profile Icon */
+
+.planner-topbar .profile-btn {
+    flex-shrink: 0;
+    margin-left: auto;
+}
+
+/* Motivational Quote */
+
+.planner-quote {
+    display: inline-block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 25px 0;
+    padding: 12px 20px;
+    background: #F0EEE5;
+    border-left: 3px solid #B7A58A;
+    color: #59685D;
+    font-style: italic;
+    border-radius: 6px;
+}
+
+.complete-task-btn {
+    background: #D9E3D9;
+    color: #253B35;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.completed-task-btn {
+    background: #E5E1D8;
+    color: #59685D;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: default;
+}
+
+/* Task Card Alignment Fix */
+
+.task-card {
+    display: grid;
+    grid-template-columns: 30px minmax(150px, 1.5fr) minmax(100px, 0.8fr) minmax(100px, 0.8fr) auto auto;
+    align-items: center;
+    gap: 16px;
+}
+
+.task-status {
+    white-space: nowrap;
+    text-align: center;
+    padding: 8px 14px;
+    border-radius: 20px;
+}
+
+.task-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+}
+
+.task-actions button {
+    padding: 9px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.edit-task-btn {
+    background: #F0EEE5;
+    color: #253B35;
+    border: none;
+    padding: 9px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* RESOURCES PAGE TOPBAR */
+
+.resources-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+.resources-topbar .profile-btn {
+    flex-shrink: 0;
+    margin-left: 20px;
+}
+
+
+/* =================================
+   RESOURCES PAGE
+================================= */
+
+/* TOPBAR */
+
+.resources-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.resources-heading h1 {
+    color: #253B35;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.resources-heading p {
+    color: #777777;
+    font-size: 15px;
+}
+
+.resources-topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.resources-topbar-actions .profile-btn {
+    flex-shrink: 0;
+}
+
+
+/* ADD RESOURCE FORM */
+
+.resource-form-section {
+    background: #FCFBF7;
+    border: 1px solid #E5E1D8;
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 30px;
+}
+
+#resourceForm {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    align-items: end;
+}
+
+.resource-form-section .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.resource-form-section .form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.resource-form-section input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #E5E1D8;
+    border-radius: 8px;
+    background: #FCFBF7;
+    color: #333333;
+    font-size: 14px;
+    outline: none;
+}
+
+.resource-form-section input:focus {
+    border-color: #B7A58A;
+}
+
+.resource-form-section input::placeholder {
+    color: #999999;
+}
+
+.resource-form-section .planner-submit-btn {
+    grid-column: 1 / 3;
+    width: 100%;
+    padding: 13px;
+    background: #253B35;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.resource-form-section .planner-submit-btn:hover {
+    background: #344F46;
+}
+
+
+/* SAVED RESOURCES */
+
+.resource-list-section {
+    margin-top: 25px;
+}
+
+.resource-list-section h2 {
+    color: #253B35;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+#resourceList {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: start;
+}
+
+#resourceList .empty-message {
+    grid-column: 1 / -1;
+    color: #777777;
+    font-size: 15px;
+    padding: 12px 0;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    #resourceForm {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #resourceList {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .resources-topbar {
+        gap: 15px;
+    }
+
+    .resources-heading h1 {
+        font-size: 24px;
+    }
+
+    #resourceForm {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-form-section .planner-submit-btn {
+        grid-column: 1;
+    }
+
+    #resourceList {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =====================================
+   RESOURCES PAGE - SAVED RESOURCE CARDS
+===================================== */
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.resource-card {
+    background: #FCFBF7;
+    border: 1px solid #E5E1D8;
+    border-radius: 12px;
+    padding: 22px 18px 16px;
+    min-height: 175px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(37, 59, 53, 0.08);
+}
+
+.resource-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.resource-card h3 {
+    font-size: 16px;
+    color: #253B35;
+    margin: 0 0 10px;
+}
+
+.resource-category {
+    background: #EEE7D8;
+    color: #806B4D;
+    padding: 5px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.resource-link {
+    color: #253B35;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: auto;
+}
+
+.resource-link:hover {
+    text-decoration: underline;
+}
+
+.delete-resource-btn {
+    background: transparent;
+    border: none;
+    color: #E74C3C;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 4px 8px;
+    margin-top: 8px;
+}
+
+.delete-resource-btn:hover {
+    color: #B83227;
+}
+
+/* Empty resource message */
+
+.resource-grid .empty-message {
+    grid-column: 1 / -1;
+    color: #777777;
+    text-align: left;
+    padding: 12px 0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+    .resource-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   RESOURCES - CARD DESIGN
+===================================== */
+
+#resourceList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 220px);
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.resource-card {
+    width: 220px;
+    min-height: 155px;
+    box-sizing: border-box;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 20px;
+    background: #FCFBF7;
+    border: 1px solid #E5E1D8;
+    border-radius: 13px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(37, 59, 53, 0.08);
+}
+
+.resource-icon {
+    font-size: 30px;
+}
+
+.resource-card h3 {
+    margin: 0;
+    color: #253B35;
+    font-size: 16px;
+}
+
+.resource-category {
+    padding: 5px 16px;
+    border-radius: 20px;
+    background: #EEE7D8;
+    color: #806B4F;
+    font-size: 12px;
+}
+
+.resource-link {
+    color: #253B35;
+    font-size: 14px;
+    text-decoration: none;
+    margin-top: 4px;
+}
+
+.resource-link:hover {
+    text-decoration: underline;
+}
+
+.delete-resource-btn {
+    position: absolute;
+    right: 12px;
+    bottom: 10px;
+
+    border: none;
+    background: transparent;
+    color: #E74C3C;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.delete-resource-btn:hover {
+    color: #B83227;
+}
+
+
+/* =====================================
+   DASHBOARD - RECENT ACTIVITIES
+===================================== */
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    background-color: #F7F6F2;
+    border: 1px solid #E5E1D8;
+    border-radius: 10px;
+}
+
+.activity-item h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #253B35;
+    margin: 0 0 5px;
+}
+
+.activity-item p {
+    font-size: 13px;
+    color: #817B70;
+    margin: 0;
+}
+
+.activity-item span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #253B35;
+    background-color: #D9E3D9;
+    padding: 6px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.activity-item span:has(+ *) {
+    margin-left: auto;
+}
+
+.empty-message {
+    color: #817B70;
+    font-size: 14px;
+    padding: 15px 0;
+}
+
+@media (max-width: 600px) {
+    .activity-item {
+        flex-wrap: wrap;
+    }
+}
+
+.edit-resource-btn {
+    background-color: #D9E3D9;
+    color: #253B35;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-right: 8px;
+}
+
+.edit-resource-btn:hover {
+    background-color: #C5D5C7;
+}
+
+
+/* =====================================
+   PROFILE PAGE - ALIGNMENT
+===================================== */
+
+.profile-details {
+    max-width: 750px;
+    margin-top: 35px;
+    padding: 28px 30px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.profile-details h2 {
+    color: var(--green);
+    font-size: 23px;
+    margin-bottom: 28px;
+}
+
+.profile-field {
+    margin-bottom: 24px;
+}
+
+.profile-field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #777;
+    margin-bottom: 9px;
+}
+
+.profile-field p {
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--green);
+    line-height: 1.5;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+    overflow-wrap: anywhere;
+}
+
+.profile-details .planner-submit-btn {
+    display: inline-block;
+    width: auto;
+    grid-column: auto;
+    padding: 0 25px;
+    height: 40px;
+    margin-top: 5px;
+}
+
+/* EDIT FORM */
+
+.profile-edit-section {
+    max-width: 750px;
+    margin-top: 25px;
+}
+
+#profileForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#profileForm .planner-submit-btn {
+    width: auto;
+    grid-column: auto;
+    padding: 0 25px;
+    align-self: flex-start;
+}
+
+#cancelEditBtn {
+    align-self: flex-start;
+}
+
+#profileMessage {
+    margin-top: 15px;
+    color: var(--green);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* PASSWORD SHOW / HIDE */
+
+.password-input-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.password-input-group input {
+    flex: 1;
+    min-width: 0;
+}
+
+.password-toggle-btn {
+    border: none;
+    background: transparent;
+    color: #6c63ff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 8px;
+    white-space: nowrap;
+}
+
+.password-toggle-btn:hover {
+    text-decoration: underline;
+}
