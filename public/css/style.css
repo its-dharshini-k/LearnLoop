@@ -1332,3 +1332,241 @@ body {
 .password-toggle-btn:hover {
     text-decoration: underline;
 }
+
+
+/* =========================================
+   LEARNLOOP - MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* MAIN APP LAYOUT */
+
+    .app-container {
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    /* SIDEBAR */
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 18px 15px;
+    }
+
+    .sidebar-logo {
+        margin-bottom: 15px;
+        padding-left: 5px;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+
+    .nav-link {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .nav-link span {
+        font-size: 16px;
+    }
+
+    .logout-link {
+        margin-top: 12px;
+    }
+
+    /* MAIN CONTENT */
+
+    .main-content {
+        width: 100%;
+        padding: 24px 18px;
+    }
+
+    /* DASHBOARD HEADER */
+
+    .topbar {
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 22px;
+    }
+
+    .topbar h1 {
+        font-size: 24px;
+    }
+
+    /* DASHBOARD WELCOME */
+
+    .welcome-section {
+        padding: 22px 18px;
+    }
+
+    /* DASHBOARD STATISTICS */
+
+    .stats-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+
+    .stat-card h2 {
+        font-size: 25px;
+    }
+
+    /* DASHBOARD BOTTOM */
+
+    .dashboard-bottom {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .activity-section,
+    .progress-section {
+        padding: 20px;
+    }
+
+    /* PLANNER HEADER */
+
+    .planner-topbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .planner-topbar h1 {
+        font-size: 24px;
+    }
+
+    .topbar-actions {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    /* PLANNER FORM */
+
+    #taskForm {
+        grid-template-columns: 1fr;
+    }
+
+    .planner-submit-btn {
+        grid-column: 1;
+    }
+
+    /* TASK FILTERS */
+
+    .task-filters {
+        flex-wrap: wrap;
+    }
+
+    /* TASK CARDS */
+
+    .task-card {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .task-name {
+        flex: 1 1 70%;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .task-actions {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+
+    /* RESOURCES HEADER */
+
+    .resources-topbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .resources-heading h1 {
+        font-size: 24px;
+    }
+
+    .resources-topbar-actions {
+        gap: 12px;
+    }
+
+    /* RESOURCE FORM */
+
+    #resourceForm {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-form-section .planner-submit-btn {
+        grid-column: 1;
+    }
+
+    /* RESOURCE CARDS */
+
+    #resourceList,
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-card {
+        width: 100%;
+        min-height: 175px;
+    }
+
+    /* PROFILE */
+
+    .profile-details {
+        width: 100%;
+        padding: 22px 18px;
+        margin-top: 22px;
+    }
+
+    .profile-edit-section {
+        width: 100%;
+    }
+
+    #profileForm .planner-submit-btn {
+        width: 100%;
+    }
+
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    .main-content {
+        padding: 20px 14px;
+    }
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        padding: 20px;
+    }
+
+    .planner-form-section,
+    .resource-form-section {
+        padding: 16px;
+    }
+
+    .task-card {
+        gap: 10px;
+    }
+
+    .profile-details {
+        padding: 20px 15px;
+    }
+
+}
